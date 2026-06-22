@@ -93,4 +93,26 @@ public class LinkedList {
 
 		return temp;
 	}
+	
+//	public Node set(int index, int num) {
+//		if (index < 0 && index >= length)
+//			return null;
+//		Node temp = head;
+//		Node prev = head;
+//		for (int i = 0; i < index; i++)
+//		{	prev=temp;
+//			temp = temp.next;
+//		}
+//        prev.value=num;
+//		return temp;
+//	}
+	
+	public boolean set(int index, int value) {
+		Node temp = get(index);
+		if(temp != null) {
+			temp.value=value;
+			return true;
+		}
+		return false;
+	}
 }

@@ -16,6 +16,9 @@ public class LLMain {
 		ll.append(100);
 		System.out.println("Total Length: "+ll.getLength());
 		ll.printAll();
+		ll.set(1, 17);
+		ll.printAll();
+		
 		
 		System.out.println(ll.get(0).value);
 		
